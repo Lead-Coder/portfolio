@@ -22,6 +22,7 @@ export const projects: Project[] = [
   {
     slug: 'trade-confirmation', title: 'Trade Confirmation Exception Management Platform', short: 'Trade confirmation platform',
     category: 'Backend & Systems', groups: ['Full Stack'], art: 'trade', featured: true,
+    repo: 'https://github.com/Lead-Coder/Barclays-Trade-Project',
     description: 'An event-driven academic capstone that moves trades from ingestion to confirmation and gives operators a way to resolve exceptions.',
     stack: ['Java 21', 'Spring Boot', 'Apache Kafka', 'React', 'TypeScript', 'CouchDB', 'Docker', 'Prometheus', 'Grafana'],
     features: ['Kafka-based ingestion, validation and enrichment', 'Electronic and paper confirmations with an MT305-style representation', 'Classified exceptions, recommendations and clustering', 'Mock work-item linking and role-based access', 'Audit trails, idempotency and controlled dead-letter replay'],
@@ -37,6 +38,7 @@ export const projects: Project[] = [
   {
     slug: 'meeting-intelligence', title: 'Meeting Minutes and Action-Item Generator', short: 'Meeting intelligence',
     category: 'AI / ML', groups: ['Full Stack'], art: 'meeting', featured: true,
+    repo: 'https://github.com/ShivsharanSanjawad/llm-capstone-project',
     description: 'A project concept that turns meeting conversations into structured minutes, actionable tasks and a dependency graph.',
     stack: ['React', 'TypeScript', 'FastAPI', 'Python', 'LLMs', 'MongoDB Atlas', 'NetworkX', 'Chrome Extension'],
     features: ['Planned audio, transcript and live extension capture', 'Planned extraction of decisions, tasks, owners, deadlines and priorities', 'Planned dependency analysis for blockers and bottlenecks', 'Intended meeting-specific assistant and exports'],

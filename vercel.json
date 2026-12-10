@@ -1,9 +1,21 @@
 ﻿{
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "routes": [
-    {"handle":"filesystem"},
-    {"src":"/(projects|about|contact)/?","dest":"/$1/index.html"},
-    {"src":"/projects/([a-z0-9-]+)/?","dest":"/projects/$1/index.html","check":true},
-    {"src":"/.*","dest":"/index.html","status":404}
+  "rewrites": [
+    {
+      "source": "/(projects|about|contact)/?",
+      "destination": "/$1/index.html"
+    },
+    {
+      "source": "/projects/:slug/",
+      "destination": "/projects/:slug/index.html"
+    },
+    {
+      "source": "/projects/:slug",
+      "destination": "/projects/:slug/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
