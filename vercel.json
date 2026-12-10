@@ -2,8 +2,12 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/(projects|about|contact)/?",
-      "destination": "/$1/index.html"
+      "source": "/:page(projects|about|contact)/",
+      "destination": "/:page/index.html"
+    },
+    {
+      "source": "/:page(projects|about|contact)",
+      "destination": "/:page/index.html"
     },
     {
       "source": "/projects/:slug/",
