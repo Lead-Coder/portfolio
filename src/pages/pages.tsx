@@ -49,7 +49,7 @@ export function About() {
     </section>
     <div className="about-sections">
       <div id="experience"><Reveal><SectionHeading label="01 / EXPERIENCE" title="Barclays." />
-        <div className="timeline"><p className="eyebrow">{experience.period} · INTERNSHIP</p><Facts fields={ [['Role',experience.role],['Team',experience.team],['Responsibilities',experience.responsibilities],['Technologies',experience.technologies],['Contributions',experience.contributions],['Learnings',experience.learnings],['Achievements',experience.achievements]] } /></div>
+        <div className="timeline"><p className="eyebrow">{experience.period} · INTERNSHIP</p><Facts fields={ [['Role',experience.role],['Team',experience.team],['Responsibilities',experience.responsibilities],['Technologies',experience.technologies],['Contributions',experience.contributions],['Learnings',experience.learnings]] } /></div>
       </Reveal></div>
       <div id="achievements"><Reveal><SectionHeading label="02 / ACHIEVEMENTS" title="Airavat Hackathon."/><div className="achievement"><p className="eyebrow">{achievement.recognition}</p><Facts fields={ [['Year',achievement.year],['Project',achievement.project],['Team',achievement.team],['Details',achievement.details]] } /></div></Reveal></div>
       <Reveal><SectionHeading label="03 / EDUCATION" title={education.institution + '.'}/><Facts fields={ [['Degree',education.degree],['Specialization',education.specialization],['Graduation year',education.graduation]] } /></Reveal>

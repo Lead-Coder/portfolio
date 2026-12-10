@@ -2,8 +2,7 @@
   name: 'Madhukar Pai',
   github: 'https://github.com/Lead-Coder',
   linkedin: 'https://www.linkedin.com/in/pai-madhukar',
-  // Fill these in to enable the email, resume, and portrait features.
-  email: '',
+  email: 'pai.madhukar30@gmail.com',
   resume: '',
   portrait: '',
   about: 'I’m interested in what happens underneath an interface: how data moves, where a system can fail, and what makes software easier to change. My projects take me across full-stack development, backend engineering and applied AI.',
@@ -13,29 +12,28 @@
 export const experience = {
   company: 'Barclays',
   period: 'June – August',
-  role: '',
-  team: '',
-  responsibilities: '',
-  technologies: '',
-  contributions: '',
-  learnings: '',
-  achievements: '',
+  role: 'Technology Developer Intern',
+  team: 'Client Reporting',
+  responsibilities: 'Responsible for the migration of 3+ legacy application features to modern portal application, whilst contributing to application modernization, maintainability and functional consistency.',
+  technologies: 'Java, SpringBoot, Angular JS, SQL, GitLab',
+  contributions: 'Developed and enhanced 10+ backend endpoints using Java and Spring Boot for enterprise banking applications, following established coding and development standards. Integrated Angular frontend components with backend services, supporting end-to-end feature development within an agile software development team.',
+  learnings: 'Performing in a collaborative environment, participating in code reviews, testing, debugging, and integration activities, working with cross-functional teams to deliver reliable application features and taking ownership of my work.',
 }
 
 export const achievement = {
   name: 'Airavat Hackathon',
   recognition: 'Finalist',
-  year: '',
-  project: '',
-  team: '',
-  details: '',
+  year: '2025',
+  project: 'Agentic AI for Diagnosing Patients',
+  team: 'CodeNerds',
+  details: 'Developed CORTEX-X with a fully autonomous society of AI Agents that debate, reason and collaborate to diagnose patients based on symptoms and medical history.',
 }
 
 export const education = {
   institution: 'SPIT, Mumbai',
-  degree: '',
+  degree: 'BTech',
   specialization: 'Computer Engineering',
-  graduation: '',
+  graduation: '2027',
 }
 
 export const skills = [
